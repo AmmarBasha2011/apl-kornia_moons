@@ -1,20 +1,20 @@
 {
-  "name": "kornia_moons",
-  "package": "kornia_moons",
-  "version": "1.0.0",
-  "title": "مكتبة kornia_moons — مكتبة kornia_moons للغة APL للغة APL",
-  "description": "مكتبة kornia_moons للغة APL. كلمات عربية للغة APL تلف حزمة kornia_moons.",
-  "entry": "kornia_moons_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "kornia_moons"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "kornia_moons"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-kornia_moons"
+ "name": "kornia_moons",
+ "package": "kornia_moons",
+ "version": "1.0.0",
+ "title": "مكتبة kornia_moons للغة APL",
+ "description": "مكتبة kornia_moons للغة APL. كلمات عربية للغة APL تلف حزمة kornia_moons.",
+ "entry": "kornia_moons_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "kornia_moons"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "kornia_moons"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-kornia_moons"
 }
