@@ -3,7 +3,7 @@
  "package": "kornia_moons",
  "version": "1.0.0",
  "title": "مكتبة kornia_moons للغة APL",
- "description": "مكتبة kornia_moons للغة APL. كلمات عربية للغة APL تلف حزمة kornia_moons.",
+ "description": "تحويل البيانات بين kornia ومكتبات الرؤية بأسماء عربية: إلى NumPy وإلى PyTorch.",
  "entry": "kornia_moons_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
