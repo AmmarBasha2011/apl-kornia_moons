@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة kornia_moons للغة APL
 
 مكتبة kornia_moons للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `kornia_moons`.
